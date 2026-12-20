@@ -102,24 +102,6 @@ export default function TopBar({
         >
           {soundEnabled ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}
         </button>
-        <input
-          ref={fileInputRef}
-          type="file"
-          accept="image/*,.json"
-          onChange={handleFileChange}
-          className="hidden"
-        />
-        <button
-          type="button"
-          onClick={() => fileInputRef.current?.click()}
-          title="Upload Canvas"
-          aria-label="Upload Canvas"
-          className="flex h-8 items-center gap-1.5 rounded-xl bg-emerald-600 px-2.5 text-xs font-semibold text-white transition hover:bg-emerald-500 active:scale-95 sm:px-3"
-        >
-          <Upload className="h-3.5 w-3.5" />
-          <span className="hidden sm:inline">Upload Canvas</span>
-          <span className="sm:hidden">Upload</span>
-        </button>
         <button
           type="button"
           onClick={onDownload}
